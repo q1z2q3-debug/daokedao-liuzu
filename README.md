@@ -91,6 +91,7 @@ python3 scripts/build_html.py     # 需 pandoc
 ## 许可
 
 正文与说明文字采用 [CC BY-NC-SA 4.0](LICENSE)：署名、非商业性使用、相同方式共享。
+- 代码许可：本仓 `tools/`、`scripts/`、`app/` 内的构建代码与脚本采用 [MIT 许可](LICENSE-CODE)；正文内容、注释、译文、图版仍依根级 [CC BY-NC-SA 4.0](LICENSE)。
 
 ---
 
